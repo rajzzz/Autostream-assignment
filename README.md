@@ -19,10 +19,6 @@ A stateful, conversational AI system designed to automate lead qualification for
     ```
     GOOGLE_API_KEY=your_api_key_here
     ```
-    or run command:
-    ```
-    export GOOGLE_API_KEY=your_api_key_here
-    ```
 
 
 4.  **Run the agent:**

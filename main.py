@@ -1,11 +1,12 @@
 import os
-import sys
 from dotenv import load_dotenv
+
+# Load environment variables from .env in the script directory
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), '.env'))
+
+import sys
 from langchain_core.messages import HumanMessage
 from src.graph import app
-
-# Load environment variables
-load_dotenv()
 
 def main():
     print("--- AutoStream Social-to-Lead Agent ---")
