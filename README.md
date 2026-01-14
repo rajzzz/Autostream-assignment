@@ -6,8 +6,7 @@ A stateful, conversational AI system designed to automate lead qualification for
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd serviceHive
+    git clone https://github.com/rajzzz/Autostream-assignment
     ```
 
 2.  **Install dependencies:**
@@ -27,14 +26,8 @@ A stateful, conversational AI system designed to automate lead qualification for
 
 
 4.  **Run the agent:**
-    You can use the provided runner script (if available) or create one to invoke the graph.
-    ```python
-    from src.graph import app
-    from langchain_core.messages import HumanMessage
-
-    # Example usage
-    response = app.invoke({"messages": [HumanMessage(content="Hi")]})
-    print(response["messages"][-1].content)
+    ```
+    python main.py
     ```
 
 ## Architecture Explanation
